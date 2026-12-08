@@ -1,4 +1,4 @@
-# CoGS: 
+# CoGS
 (AAAI 2027) Weakly Supervised Collaborative Semantic Occupancy Prediction with Communication-Efficient 3D Gaussian Sharing
 
 ## 📢 Code Release Status
